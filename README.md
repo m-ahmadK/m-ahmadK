@@ -1,4 +1,4 @@
-# 👨‍💻 Hi, I'm Muhammad AHmad 
+# 👨‍💻 Hi, I'm Muhammad Ahmad 
 
 ### Full-Stack Developer | Mobile App Specialist | Game Dev Enthusiast
 
