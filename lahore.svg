@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Ahmad Khokhar</title>
+  <desc id="desc">Lahore at dusk, with Minar-e-Pakistan and the domes of Badshahi Mosque.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".25">
+      <stop stop-color="#0b192b"/><stop offset=".6" stop-color="#112b40"/><stop offset="1" stop-color="#21505b"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffdfa0"/><stop offset="1" stop-color="#f29a70"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 28V0H28" stroke="#95e6d5" opacity=".1" fill="none"/>
+    </pattern>
+    <g id="dome">
+      <path d="M-24 0V-6Q-37-25-7-39L0-45L7-39Q37-25 24-6V0Z"/>
+      <path d="M0-44V-56M-25-6H25" stroke-width="2"/>
+      <circle cy="-49" r="2"/>
+    </g>
+    <g id="minaret">
+      <path d="M-6 0L-4-88H4L6 0M-7-88H7L5-92V-99L0-105L-5-99V-92Z"/>
+      <path d="M0-105V-113M-7-66H7M-7-40H7" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="960" height="220" rx="16" fill="url(#sky)"/>
+  <path fill="url(#grid)" d="M542 0H944Q960 0 960 16V202H542Z"/>
+  <g fill="none" stroke="#9ef1dd" opacity=".24">
+    <circle cx="793" cy="122" r="98"/><circle cx="793" cy="122" r="108" stroke-dasharray="2 7"/>
+  </g>
+  <circle cx="793" cy="122" r="81" fill="url(#sun)"/>
+  <path d="M540 180L625 150L704 166L810 130L897 147L960 119V200H540Z" fill="#397174"/>
+  <path d="M490 198L642 164L760 181L904 144L960 158V204H490Z" fill="#204753"/>
+  <g fill="#102639" stroke="#102639">
+    <use href="#minaret" x="747" y="190"/><use href="#minaret" x="930" y="190"/>
+    <use href="#dome" transform="translate(781 165) scale(.78)"/>
+    <use href="#dome" transform="translate(897 165) scale(.78)"/>
+    <use href="#dome" transform="translate(839 155) scale(1.12)"/>
+    <path d="M746 160H810V150H868V160H930V201H746Z"/>
+    <path d="M620 192Q656 182 663 105L666 67H676L679 105Q686 182 722 192Z"/>
+    <path d="M666 70L662 60H680L676 70M666 60L671 32L676 60Z"/>
+    <path d="M659 74H683M658 79H684M656 100H686M649 147H693M671 34V18" stroke-width="2.5"/>
+    <path d="M620 194Q626 148 671 192Q716 148 722 194Z"/>
+  </g>
+  <path d="M646 185Q665 161 668 104M696 185Q677 161 674 104M659 82H683M657 103H685" stroke="#69b3af" stroke-width="2" fill="none"/>
+  <path d="M824 197V179Q824 169 839 162Q854 169 854 179V197M764 195V181Q764 173 772 171Q780 173 780 181V195M896 195V181Q896 173 904 171Q912 173 912 181V195" fill="#e9b783"/>
+  <path d="M0 204H480L609 188H722V184H743V191H960V204Q960 220 944 220H16Q0 220 0 204" fill="#0b192b"/>
+  <g stroke="#a1ecd9" stroke-width="2">
+    <path d="M584 54H596M590 48V60M900 44H910M905 39V49M704 36H710M707 33V39"/>
+  </g>
+  <text x="44" y="64" fill="#8de4cf" font-family="Arial, sans-serif" font-weight="bold" font-size="18" letter-spacing="4">SOFTWARE ENGINEERING</text>
+  <text x="42" y="126" fill="#fffaf0" font-family="Georgia, serif" font-weight="bold" font-size="42" textLength="550" lengthAdjust="spacingAndGlyphs" letter-spacing="-1">Muhammad Ahmad Khokhar</text>
+  <path stroke="#f9c488" stroke-width="3" d="M46 163H84"/>
+  <text x="99" y="170" fill="#c9dfeb" font-family="Arial, sans-serif" font-size="21" letter-spacing="1">Lahore, Pakistan</text>
+</svg>
