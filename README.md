@@ -1,23 +1,34 @@
-![Muhammad Ahmad Khokhar · Software engineering · Lahore, Pakistan](./lahore.svg)
+![Muhammad Ahmad Khokhar, Lahore, Pakistan](./lahore.svg)
 
-I’m a software engineering student at **Riphah International University**. I build Flutter apps and Java desktop tools, and I use Python to test C++ programs from the command line.
+**[Projects](https://github.com/m-ahmadK/m-ahmadK/blob/profile-catalog/PROJECTS.md)** · **[Languages](https://github.com/m-ahmadK/m-ahmadK/blob/profile-catalog/PROJECTS.md#languages)** · **[Skills](https://github.com/m-ahmadK/m-ahmadK/blob/profile-catalog/PROJECTS.md#skills)** · **[Portfolio](https://my-portfolio-nu-one-15.vercel.app)**
 
-[LinkedIn](https://www.linkedin.com/in/muhammad-ahmad-arshad-3b8332341) · [Email](mailto:muhammadahhmad946@gmail.com) · [Portfolio source](https://github.com/m-ahmadK/my-portfolio)
+I study software engineering at **Riphah International University in Lahore**. I build tools for medical imaging research and software testing, from Flutter interfaces to Python services.
 
 ## Selected projects
 
-### [E-Clinic](https://github.com/m-ahmadK/E-Clinic-MAD_Project_Flutter) · Flutter
+### [NeuroLens](https://github.com/m-ahmadK/m-ahmadK/blob/profile-catalog/PROJECTS.md#neurolens) · Final year project
 
-A team project for booking appointments and chatting with doctors. Patients, doctors and administrators each have their own view of the clinic.
+A research prototype for classifying brain MRI scans and outlining suspected tumor regions. The review screen pairs model predictions with segmentation overlays. It is not intended for diagnosis.
 
-### [Library management](https://github.com/m-ahmadK/LMS-SQE-Project) · C++ and Python
+**Python · PyTorch · U-Net · FastAPI · Flutter · PostgreSQL**
 
-A console application for finding, borrowing and returning books. The [test suite](https://github.com/m-ahmadK/LMS-SQE-Project/blob/main/automation_tests.py) drives the menus through standard input and checks the responses.
+### [Formpilot](https://github.com/m-ahmadK/m-ahmadK/blob/profile-catalog/PROJECTS.md#formpilot) · Desktop automation
 
-### [Calculator API](https://github.com/m-ahmadK/calculator-cicd-lab) · Node.js
+A desktop app for mapping fields and testing Google Forms with synthetic data. A dry run lets the form owner review test inputs before submission.
 
-An HTTP service that checks integer inputs before performing calculations. The [CI runs](https://github.com/m-ahmadK/calculator-cicd-lab/actions/workflows/ci.yml) show how changes are tested.
+**Python · PySide6 · Playwright · Pydantic**
 
-## More work
+### [E-Clinic](https://github.com/m-ahmadK/E-Clinic-MAD_Project_Flutter) · Team project
 
-[Java clinic desktop app](https://github.com/m-ahmadK/E_Clinic_Health_Care) · [C++ bookstore](https://github.com/m-ahmadK/Book-Store-Cpp) · [AI hackathon exercises](https://github.com/m-ahmadK/ai-hackathon-tasks)
+A mobile app for booking appointments and messaging doctors, with separate views for patients, clinicians and administrators.
+
+**Dart · Flutter · Firebase**
+
+## Languages and tools
+
+- **Languages** · Python, Dart, C++, Java, JavaScript and SQL
+- **AI and imaging** · PyTorch, image classification and U-Net segmentation
+- **Apps and data** · Flutter, FastAPI, PySide6, PostgreSQL and MySQL
+- **Testing and delivery** · Playwright, pytest, Docker and GitHub Actions
+
+[Browse all public projects](https://github.com/m-ahmadK/m-ahmadK/blob/profile-catalog/PROJECTS.md#public-repositories) · [LinkedIn](https://www.linkedin.com/in/muhammad-ahmad-arshad-3b8332341) · [Email](mailto:muhammadahhmad946@gmail.com)
