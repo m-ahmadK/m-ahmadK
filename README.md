@@ -1,69 +1,23 @@
-# 👨‍💻 Hi, I'm Muhammad Ahmad 
+# Muhammad Ahmad Khokhar
 
-### Full-Stack Developer | Mobile App Specialist | Game Dev Enthusiast
+I'm a software engineering student at Riphah International University in Lahore.
+I build Flutter apps, Java desktop tools and C++ systems, and write automated tests for them.
 
----
+## Selected work
 
-## 🛠️ Technical Arsenal
+| Project | What you can explore |
+| --- | --- |
+| [E-Clinic for Flutter](https://github.com/m-ahmadK/E-Clinic-MAD_Project_Flutter) | A team project with patient, doctor and administrator screens, appointment booking and chat. |
+| [Calculator API](https://github.com/m-ahmadK/calculator-cicd-lab) | A Node.js HTTP service with integer validation, automated tests and GitHub Actions. |
+| [Library management](https://github.com/m-ahmadK/LMS-SQE-Project) | A C++ console application exercised by Python subprocess tests. |
+| [AI hackathon tasks](https://github.com/m-ahmadK/ai-hackathon-tasks) | Team work on near-duplicate detection and association-rule mining. |
+| [E-Clinic for Java](https://github.com/m-ahmadK/E_Clinic_Health_Care) | A Swing desktop project with MySQL-backed appointment and patient records. |
+| [Bookstore](https://github.com/m-ahmadK/Book-Store-Cpp) | A C++ exercise in file-based inventory and sales. |
 
-<table align="center">
-  <tr>
-    <td align="center" width="200"><strong>Mobile</strong></td>
-    <td align="center" width="200"><strong>Web (MERN)</strong></td>
-    <td align="center" width="200"><strong>Game & Logic</strong></td>
-    <td align="center" width="200"><strong>Backend/Systems</strong></td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" />
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" /><br>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white" />
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white" />
-    </td>
-  </tr>
-</table>
+## Activity
 
----
+[Recent contributions](https://github.com/m-ahmadK?tab=overview) · [Calculator CI runs](https://github.com/m-ahmadK/calculator-cicd-lab/actions/workflows/ci.yml)
 
-## 📂 Key Projects
+## Contact
 
-#### 🏥 **E-Clinic App** > (https://github.com/m-ahmadK/E_Clinic_Health_Care)**Flutter | Firebase**
-> A cross-platform mobile solution for healthcare management, focusing on clean UI/UX and real-time data handling.
-
-#### 🎬 **MERN Movie Stream**
-> **MongoDB | Express | React | Node.js**
-> A full-stack web application featuring dynamic content rendering, user authentication, and a responsive media catalog.
-
-#### 🔫 **Unity FPS Game** > **C# | Unity Engine**
-> A first-person shooter with custom physics, environment assets, and player mechanics.
-
-#### 🕹️ **Book Store & File Management system** > (https://github.com/m-ahmadK/Book-Store-Cpp)
-> **C++**
-> Classic logic implementation featuring a custom File I/O system for persistent book management.
-
----
-
-## 📈 Activity & Insights
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=m_ahmadK&show_icons=true&theme=dark&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m_ahmadK&layout=compact&theme=dark&hide_border=true" />
-</p>
-
----
-
-## 📫 Connect with me
-<p align="left">
-<a href="muhammadahhmad946@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://linkedin.com/in/muhammad-ahmad-arshad-3b8332341"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
+[Portfolio source](https://github.com/m-ahmadK/my-portfolio) · [LinkedIn](https://linkedin.com/in/muhammad-ahmad-arshad-3b8332341) · [Email](mailto:muhammadahhmad946@gmail.com)
