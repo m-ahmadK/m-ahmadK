@@ -24,7 +24,7 @@ Desktop testing tool for authorized Google Forms using synthetic data. **Private
 
 [Source](https://github.com/m-ahmadK/Book-Store-Cpp)
 
-**Languages**  C++
+**Languages**  C++ · Python
 
 **Skills and topics**  Command line · File handling · Inventory management
 
@@ -76,7 +76,7 @@ Desktop testing tool for authorized Google Forms using synthetic data. **Private
 - **HTML** · [Campus Tech Fest](https://github.com/m-ahmadK/CampusTechFest-56389), [Portfolio](https://github.com/m-ahmadK/my-portfolio)
 - **Java** · [E-Clinic desktop](https://github.com/m-ahmadK/E_Clinic_Health_Care)
 - **JavaScript** · [Calculator API](https://github.com/m-ahmadK/calculator-cicd-lab), [Portfolio](https://github.com/m-ahmadK/my-portfolio)
-- **Python** · [NeuroLens](#neurolens), [Formpilot](#formpilot), [Library management](https://github.com/m-ahmadK/LMS-SQE-Project)
+- **Python** · [NeuroLens](#neurolens), [Formpilot](#formpilot), [Bookstore](https://github.com/m-ahmadK/Book-Store-Cpp), [Library management](https://github.com/m-ahmadK/LMS-SQE-Project)
 - **SQL** · [NeuroLens](#neurolens), [E-Clinic desktop](https://github.com/m-ahmadK/E_Clinic_Health_Care)
 
 [Back to projects](#projects)
